@@ -97,10 +97,10 @@ Buka browser dan kunjungi:
 #### Akun Demonstrasi Lokal (Hasil Seeder)
 | Peran | Email | Kata Sandi | Portal Login |
 |---|---|---|---|
-| **Super Admin** | `admin@stokin.id` | `password123` | `/admin/login` |
-| **Pemilik Toko 1** (*Toko Berkah Sembako*) | `budi@berkah.com` | `password123` | `/login` |
-| **Pegawai Toko 1** (*Toko Berkah Sembako*) | `ahmad@berkah.com` | `password123` | `/login` |
-| **Pemilik Toko 2** (*Warung Barokah Snack*) | `siti@barokah.com` | `password123` | `/login` |
+| **Super Admin** | `admin@gmail.com` | `123` | `/admin/login` |
+| **Pemilik Toko 1** (*Agape Grocery*) | `elise@gmail.com` | `elise123` | `/login` |
+| **Pegawai Toko 1** (*Agape Grocery*) | `anya@gmail.com` | `anya123` | `/login` |
+| **Pemilik Toko 2** (*Grace Market*) | `ariana@gmail.com` | `ariana123` | `/login` |
 
 ---
 
