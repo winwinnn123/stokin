@@ -1,9 +1,0 @@
-.git
-.env
-vendor
-node_modules
-database/database.sqlite
-storage/logs/*
-.phpunit.result.cache
-phpunit.xml.bak
-docs
